@@ -1,0 +1,119 @@
+DATE,START KM,STARTING POINT,DESTINATION,END KM,TOTAL KM,AB KMs,BC KMs,SK KMs,MB KMs,ON KMs,QC KMs,YT KMs,AB Fuel,BC Fuel,SK Fuel,MB Fuel,ON Fuel,QC Fuel,source_file,source_pdf_page,flag_informal_origin,flag_informal_destination,flag_km_sum_mismatch,data_quality_notes,review_status
+2022-01-02,702870,"Nisku, AB","Grande Prairie, AB",703370,500,500,,,,,,,500,,,,,,raw/Distance log 2.pdf,Page 5,False,False,False,,OK
+2022-01-03,703370,"Grande Prairie, AB","Nisku, AB",704000,630,630,,,,,,,,,,,,,raw/Distance log 2.pdf,Page 5,False,False,False,,OK
+2022-01-10,704000,Nisku to Grande prairie,"Nisku, AB",704950,950,950,,,,,,,700,,,,,,raw/Distance log 2.pdf,Page 5,True,False,False,"Origin is a route description, not a city name: ""Nisku to Grande prairie""",NEEDS_REVIEW
+2022-01-11,704950,"Nisku, AB","Kamloops, BC",705800,850,400,450,,,,,,550,,,,,,raw/Distance log 2.pdf,Page 5,False,False,False,,OK
+2022-01-12,705800,"Kamloops, BC","Nisku, AB",706600,800,350,450,,,,,,,600,,,,,raw/Distance log 2.pdf,Page 5,False,False,False,,OK
+2022-01-13,706600,nisku to grande prairie,"Nisku, AB",707600,1000,1000,,,,,,,610,,,,,,raw/Distance log 2.pdf,Page 5,True,False,False,"Origin is a route description, not a city name: ""nisku to grande prairie""",NEEDS_REVIEW
+2022-01-14,707600,nisku to grande prairie,"Nisku, AB",708650,1050,1050,,,,,,,,,,,,,raw/Distance log 2.pdf,Page 5,True,False,False,"Origin is a route description, not a city name: ""nisku to grande prairie""",NEEDS_REVIEW
+2022-01-18,708650,"Nisku, AB","Fort St. Jhon, BC",709220,570,420,150,,,,,,724,,,,,,raw/Distance log 2.pdf,Page 5,False,False,False,,OK
+2022-01-19,709220,"Fort St. Jhon, BC",Red Deer to Nisku,710250,1030,880,150,,,,,,650,,,,,,raw/Distance log 2.pdf,Page 5,False,True,False,"Destination is a route description, not a city name: ""Red Deer to Nisku""",NEEDS_REVIEW
+2022-01-20,710250,"Nisku, AB","Prince George, BC",711050,800,450,350,,,,,,432,,,,,,raw/Distance log 2.pdf,Page 5,False,False,False,,OK
+2022-01-21,711050,"Prince George, BC","Nisku, AB",712000,950,550,400,,,,,,,345,,,,,raw/Distance log 2.pdf,Page 5,False,False,False,,OK
+2022-01-24,712000,"Nisku, AB","Grande Prairie, AB",712550,550,550,,,,,,,645,,,,,,raw/Distance log 2.pdf,Page 5,False,False,False,,OK
+2022-01-25,712550,"Grande Prairie, AB","Nisku, AB",713150,600,600,,,,,,,585,,,,,,raw/Distance log 2.pdf,Page 5,False,False,False,,OK
+2022-01-26,713150,"Nisku, AB","Fort St. Jhon, BC",713950,800,650,150,,,,,,,,,,,,raw/Distance log 2.pdf,Page 5,False,False,False,,OK
+2022-01-27,713950,"Fort St. Jhon, BC","Nisku, AB",714630,680,530,150,,,,,,650,,,,,,raw/Distance log 2.pdf,Page 5,False,False,False,,OK
+2022-01-30,714630,"Nisku, AB","Fort St. Jhon, BC",715230,600,500,100,,,,,,,,,,,,raw/Distance log 2.pdf,Page 5,False,False,False,,OK
+2022-01-31,715230,"Fort St. Jhon, BC","Nisku, AB",716080,850,600,200,,,,,,690,,,,,,raw/Distance log 2.pdf,Page 5,False,False,True,Jurisdiction KMs sum (800.0) does not match TOTAL KM (850.0),NEEDS_REVIEW
+2022-02-06,716080,"Nisku, AB","Kelowna, BC",717150,1070,500,570,,,,,,550,,,,,,raw/Distance log 2.pdf,Page 4,False,False,False,,OK
+2022-02-07,717150,"Kelowna, BC","Grande Prairie, AB",718200,1050,550,500,,,,,,550,477,,,,,raw/Distance log 2.pdf,Page 4,False,False,False,,OK
+2022-02-08,718200,"Fort St. Jhon, BC","Nisku, AB",719150,950,650,300,,,,,,,,,,,,raw/Distance log 2.pdf,Page 4,False,False,False,,OK
+2022-02-09,719150,"Nisku, AB","Fort St. Jhon, BC",720050,900,750,150,,,,,,645,,,,,,raw/Distance log 2.pdf,Page 4,False,False,False,,OK
+2022-02-10,720050,"Grande Prairie, AB","Nisku, AB",720580,530,400,130,,,,,,640,,,,,,raw/Distance log 2.pdf,Page 4,False,False,False,,OK
+2022-02-13,720580,Nisku to Kamloops,"Williams Lake,BC",721780,1200,500,700,,,,,,,,,,,,raw/Distance log 2.pdf,Page 4,True,False,False,"Origin is a route description, not a city name: ""Nisku to Kamloops""",NEEDS_REVIEW
+2022-02-14,721780,"Williams Lake, BC","Nisku, AB",722830,1050,550,500,,,,,,,646,,,,,raw/Distance log 2.pdf,Page 4,False,False,False,,OK
+2022-02-15,722830,"Nisku, AB","Fort St. Jhon, BC",723630,800,650,150,,,,,,680,,,,,,raw/Distance log 2.pdf,Page 4,False,False,False,,OK
+2022-02-16,723630,"Fort St. Jhon, BC","Nisku, AB",724480,850,700,150,,,,,,650,,,,,,raw/Distance log 2.pdf,Page 4,False,False,False,,OK
+2022-02-17,724480,"Nisku, AB","Valleyview, AB",724850,370,370,,,,,,,,,,,,,raw/Distance log 2.pdf,Page 4,False,False,False,,OK
+2022-02-18,724850,"Grande Prairie, AB","Nisku, AB",725500,650,650,,,,,,,400,,,,,,raw/Distance log 2.pdf,Page 4,False,False,False,,OK
+2022-02-21,725500,"Nisku, AB","Fort St. Jhon, BC",726300,800,650,150,,,,,,550,,,,,,raw/Distance log 2.pdf,Page 4,False,False,False,,OK
+2022-02-22,726300,"Fort St. Jhon, BC",Nisku to Calgary,727450,1150,1000,150,,,,,,730,,,,,,raw/Distance log 2.pdf,Page 4,False,True,False,"Destination is a route description, not a city name: ""Nisku to Calgary""",NEEDS_REVIEW
+2022-02-23,727450,Calgary to Grande Prairie,"Nisku, AB",728650,1200,1200,,,,,,,680,,,,,,raw/Distance log 2.pdf,Page 4,True,False,False,"Origin is a route description, not a city name: ""Calgary to Grande Prairie""",NEEDS_REVIEW
+2022-02-24,728650,Nisku to Chetwynd,"Prince George, BC",729750,1100,650,450,,,,,,440,,,,,,raw/Distance log 2.pdf,Page 4,True,False,False,"Origin is a route description, not a city name: ""Nisku to Chetwynd""",NEEDS_REVIEW
+2022-02-25,729750,"Prince George, BC","Nisku, AB",730600,850,450,350,,,,,,,340,,,,,raw/Distance log 2.pdf,Page 4,False,False,True,Jurisdiction KMs sum (800.0) does not match TOTAL KM (850.0),NEEDS_REVIEW
+2022-02-28,730600,nisku to grande prairie,"Nisku, AB",731600,1000,1000,,,,,,,530,,,,,,raw/Distance log 2.pdf,Page 4,True,False,False,"Origin is a route description, not a city name: ""nisku to grande prairie""",NEEDS_REVIEW
+2022-03-01,731600,"Nisku, AB","Fort St. Jhon, BC",732400,800,650,150,,,,,,650,,,,,,raw/Distance log 2.pdf,Page 3,False,False,False,,OK
+2022-03-02,732400,"Fort St. Jhon, BC",Nisku to Fox Creek,733470,1070,920,150,,,,,,700,,,,,,raw/Distance log 2.pdf,Page 3,False,True,False,"Destination is a route description, not a city name: ""Nisku to Fox Creek""",NEEDS_REVIEW
+2022-03-03,733470,Fox Creek to Grande Prairie,Nisku to Valleyview,734550,1080,1080,,,,,,,700,,,,,,raw/Distance log 2.pdf,Page 3,True,True,False,"Origin is a route description, not a city name: ""Fox Creek to Grande Prairie"" | Destination is a route description, not a city name: ""Nisku to Valleyview""",NEEDS_REVIEW
+2022-03-04,734550,"Valleyview, AB",Chetwynd to Nisku,735650,1100,750,350,,,,,,,,,,,,raw/Distance log 2.pdf,Page 3,False,True,False,"Destination is a route description, not a city name: ""Chetwynd to Nisku""",NEEDS_REVIEW
+2022-03-07,735650,Nisku to Chetwynd,"Prince George, BC",736700,1050,650,400,,,,,,850,,,,,,raw/Distance log 2.pdf,Page 3,True,False,False,"Origin is a route description, not a city name: ""Nisku to Chetwynd""",NEEDS_REVIEW
+2022-03-08,736700,"Prince George, BC","Nisku, AB",737550,850,500,350,,,,,,650,,,,,,raw/Distance log 2.pdf,Page 3,False,False,False,,OK
+2022-03-09,737550,nisku to grande prairie,"Nisku, AB",738550,1000,1000,,,,,,,621,,,,,,raw/Distance log 2.pdf,Page 3,True,False,False,"Origin is a route description, not a city name: ""nisku to grande prairie""",NEEDS_REVIEW
+2022-03-10,738550,Nisku to Chetwynd,"Prince George, BC",739600,1050,650,400,,,,,,,650,,,,,raw/Distance log 2.pdf,Page 3,True,False,False,"Origin is a route description, not a city name: ""Nisku to Chetwynd""",NEEDS_REVIEW
+2022-03-11,739600,"Prince George, BC","Nisku, AB",740600,1000,650,350,,,,,,,,,,,,raw/Distance log 2.pdf,Page 3,False,False,False,,OK
+2022-03-14,740600,nisku to grande prairie,"Nisku, AB",741650,1050,1050,,,,,,,650,,,,,,raw/Distance log 2.pdf,Page 3,True,False,False,"Origin is a route description, not a city name: ""nisku to grande prairie""",NEEDS_REVIEW
+2022-03-15,741650,Nisku to Clairmont,"Nisku, AB",742700,1050,1050,,,,,,,750,,,,,,raw/Distance log 2.pdf,Page 3,True,False,False,"Origin is a route description, not a city name: ""Nisku to Clairmont""",NEEDS_REVIEW
+2022-03-16,742700,Nisku to Hinton,Red Deer to Nisku,743580,880,880,,,,,,,600,,,,,,raw/Distance log 2.pdf,Page 3,True,True,False,"Origin is a route description, not a city name: ""Nisku to Hinton"" | Destination is a route description, not a city name: ""Red Deer to Nisku""",NEEDS_REVIEW
+2022-03-17,743580,"Nisku, AB","Prince George, BC",744350,770,420,350,,,,,,330,,,,,,raw/Distance log 2.pdf,Page 3,False,False,False,,OK
+2022-03-18,744350,"Prince George, BC","Nisku, AB",745300,950,600,350,,,,,,550,,,,,,raw/Distance log 2.pdf,Page 3,False,False,False,,OK
+2022-03-21,745300,Nisku to Hinton,Calgary to Nisku,746450,1150,1150,,,,,,,350,,,,,,raw/Distance log 2.pdf,Page 3,True,True,False,"Origin is a route description, not a city name: ""Nisku to Hinton"" | Destination is a route description, not a city name: ""Calgary to Nisku""",NEEDS_REVIEW
+2022-03-22,746450,Nisku to Clairmont,Acheson to Clairmont,747550,1100,1100,,,,,,,500,,,,,,raw/Distance log 2.pdf,Page 3,True,True,False,"Origin is a route description, not a city name: ""Nisku to Clairmont"" | Destination is a route description, not a city name: ""Acheson to Clairmont""",NEEDS_REVIEW
+2022-03-23,747550,Clairmont to Edm.,Edm. to Clairmont,748650,1100,1100,,,,,,,500,,,,,,raw/Distance log 2.pdf,Page 3,True,True,False,"Origin is a route description, not a city name: ""Clairmont to Edm."" | Destination is a route description, not a city name: ""Edm. to Clairmont""",NEEDS_REVIEW
+2022-03-24,748650,Clairmont to Edm.,Edm. to Clairmont,749750,1100,1100,,,,,,,550,,,,,,raw/Distance log 2.pdf,Page 3,True,True,False,"Origin is a route description, not a city name: ""Clairmont to Edm."" | Destination is a route description, not a city name: ""Edm. to Clairmont""",NEEDS_REVIEW
+2022-03-25,749750,Clairmont to Edm.,"Nisku, AB",750450,700,700,,,,,,,550,,,,,,raw/Distance log 2.pdf,Page 3,True,False,False,"Origin is a route description, not a city name: ""Clairmont to Edm.""",NEEDS_REVIEW
+2022-03-28,750450,"Nisku, AB","Kamloops, BC",751350,900,450,450,,,,,,550,,,,,,raw/Distance log 2.pdf,Page 3,False,False,False,,OK
+2022-03-29,751350,Kamloops to Surrey,"Valemount, BC",752380,1030,,1030,,,,,,,500,,,,,raw/Distance log 2.pdf,Page 3,True,False,False,"Origin is a route description, not a city name: ""Kamloops to Surrey""",NEEDS_REVIEW
+2022-03-30,752380,"Valemount, BC","Nisku, AB",752980,600,500,100,,,,,,690,,,,,,raw/Distance log 2.pdf,Page 3,False,False,False,,OK
+2022-03-31,752980,"Nisku, AB","Kelowna, BC",754000,1020,520,500,,,,,,,,,,,,raw/Distance log 2.pdf,Page 3,False,False,False,,OK
+2022-04-01,754000,"Kelowna, BC","Nisku, AB",755050,1050,500,550,,,,,,,550,,,,,raw/Distance log 2.pdf,Page unknown,False,False,False,,OK
+2022-04-04,755050,"Nisku, AB","Clairmont, AB",755600,550,550,,,,,,,963,,,,,,raw/Distance log 2.pdf,Page unknown,False,False,False,,OK
+2022-04-05,755600,"Clairmont to FSJ, BC","Nisku, AB",756550,950,650,300,,,,,,,,,,,,raw/Distance log 2.pdf,Page unknown,True,False,False,"Origin is a route description, not a city name: ""Clairmont to FSJ, BC""",NEEDS_REVIEW
+2022-04-06,756550,Nisku to prince george,"Jasper, AB",757700,1150,500,650,,,,,,,,,,,,raw/Distance log 2.pdf,Page unknown,True,False,False,"Origin is a route description, not a city name: ""Nisku to prince george""",NEEDS_REVIEW
+2022-04-07,757700,nisku to grande prairie,"Nisku, AB",758800,1100,1100,,,,,,,690,,,,,,raw/Distance log 2.pdf,Page unknown,True,False,False,"Origin is a route description, not a city name: ""nisku to grande prairie""",NEEDS_REVIEW
+2022-04-10,758800,"Nisku, AB","Grande Prairie, AB",759300,500,500,,,,,,,630,,,,,,raw/Distance log 2.pdf,Page unknown,False,False,False,,OK
+2022-04-11,759300,"Grande Prairie, AB","Nisku, AB",759850,550,550,,,,,,,350,,,,,,raw/Distance log 2.pdf,Page unknown,False,False,False,,OK
+2022-04-12,759850,"Nisku, AB","Kelowna, BC",760850,1000,500,500,,,,,,,500,,,,,raw/Distance log 2.pdf,Page unknown,False,False,False,,OK
+2022-04-13,760850,"Kelowna, BC","Nisku, AB",761800,950,450,500,,,,,,500,,,,,,raw/Distance log 2.pdf,Page unknown,False,False,False,,OK
+2022-04-14,761800,"Nisku, AB","Prince George, BC",762600,800,450,350,,,,,,,,,,,,raw/Distance log 2.pdf,Page unknown,False,False,False,,OK
+2022-04-15,762600,"Prince George, BC","Nisku, AB",763450,850,500,350,,,,,,,400,,,,,raw/Distance log 2.pdf,Page unknown,False,False,False,,OK
+2022-04-18,763450,"Nisku, AB","Fort St. Jhon, BC",764150,700,550,150,,,,,,610,,,,,,raw/Distance log 2.pdf,Page unknown,False,False,False,,OK
+2022-04-19,764150,"Fort St. Jhon, BC","Nisku, AB",764900,750,600,150,,,,,,550,,,,,,raw/Distance log 2.pdf,Page unknown,False,False,False,,OK
+2022-04-20,764900,Nisku to Manning,"Chetwynd, BC",765950,1050,900,150,,,,,,440,,,,,,raw/Distance log 2.pdf,Page unknown,True,False,False,"Origin is a route description, not a city name: ""Nisku to Manning""",NEEDS_REVIEW
+2022-04-21,765950,"Chetwynd to PG, BC","Nisku, AB",767050,1100,500,600,,,,,,,350,,,,,raw/Distance log 2.pdf,Page unknown,True,False,False,"Origin is a route description, not a city name: ""Chetwynd to PG, BC""",NEEDS_REVIEW
+2022-04-22,767050,"Nisku, AB","Nisku, AB",767170,120,120,,,,,,,,,,,,,raw/Distance log 2.pdf,Page unknown,False,False,False,,OK
+2022-04-24,767170,"Nisku, AB","Agassiz, BC",768270,1100,500,600,,,,,,740,,,,,,raw/Distance log 2.pdf,Page unknown,False,False,False,,OK
+2022-04-25,768270,"Agassiz, BC","Hinton, AB",769270,1000,800,200,,,,,,,535,,,,,raw/Distance log 2.pdf,Page unknown,False,False,False,,OK
+2022-04-26,769270,"Hinton to GP, AB","Nisku, AB",770320,1050,1050,,,,,,,600,,,,,,raw/Distance log 2.pdf,Page unknown,True,False,False,"Origin is a route description, not a city name: ""Hinton to GP, AB""",NEEDS_REVIEW
+2022-04-28,770320,"Nisku, AB","Abbotsford, BC",771515,1195,530,665,,,,,,662,,,,,,raw/Distance log 2.pdf,Page unknown,False,False,False,,OK
+2022-05-02,771515,"Abbotsford, BC","Valemount, BC",772250,735,,735,,,,,,,550,,,,,raw/Distance log 2.pdf,Page 1,False,False,False,,OK
+2022-05-03,772250,"Valemount, BC","Nisku, AB",772750,500,450,50,,,,,,688,,,,,,raw/Distance log 2.pdf,Page 1,False,False,False,,OK
+2022-05-04,772750,nisku to grande prairie,"Nisku, AB",773800,1050,1050,,,,,,,,,,,,,raw/Distance log 2.pdf,Page 1,True,False,False,"Origin is a route description, not a city name: ""nisku to grande prairie""",NEEDS_REVIEW
+2022-05-05,773800,"Nisku, AB","Dawson Creek, BC",774430,630,550,80,,,,,,690,,,,,,raw/Distance log 2.pdf,Page 1,False,False,False,,OK
+2022-05-06,774430,"Fort St. Jhon, BC","Nisku, AB",775250,820,600,220,,,,,,500,,,,,,raw/Distance log 2.pdf,Page 1,False,False,False,,OK
+2022-05-09,775250,nisku to grande prairie,"Nisku, AB",776280,1030,1030,,,,,,,500,,,,,,raw/Distance log 2.pdf,Page 1,True,False,False,"Origin is a route description, not a city name: ""nisku to grande prairie""",NEEDS_REVIEW
+2022-05-10,776280,nisku to grande prairie,"Nisku, AB",777300,1020,1020,,,,,,,500,,,,,,raw/Distance log 2.pdf,Page 1,True,False,False,"Origin is a route description, not a city name: ""nisku to grande prairie""",NEEDS_REVIEW
+2022-05-11,777300,"Nisku, AB","Chetwynd, BC",778050,750,600,150,,,,,,,,,,,,raw/Distance log 2.pdf,Page 1,False,False,False,,OK
+2022-05-12,778050,"Chetwynd, BC","Nisku, AB",778950,900,700,200,,,,,,600,,,,,,raw/Distance log 2.pdf,Page 1,False,False,False,,OK
+2022-05-15,778950,"Nisku, AB","Prince George, BC",779750,800,450,350,,,,,,,,,,,,raw/Distance log 2.pdf,Page 1,False,False,False,,OK
+2022-05-16,779750,"Prince George, BC","Nisku, AB",780650,900,550,350,,,,,,,600,,,,,raw/Distance log 2.pdf,Page 1,False,False,False,,OK
+2022-05-20,780650,Nisku to Whitecourt,"Nisku, AB",781080,430,430,,,,,,,680,,,,,,raw/Distance log 2.pdf,Page 1,True,False,False,"Origin is a route description, not a city name: ""Nisku to Whitecourt""",NEEDS_REVIEW
+2022-05-23,781080,"Nisku, AB","Chetwynd, BC",781850,770,600,170,,,,,,250,,,,,,raw/Distance log 2.pdf,Page 1,False,False,False,,OK
+2022-05-24,781850,"Chetwynd, BC","Nisku, AB",782700,850,650,200,,,,,,624,,,,,,raw/Distance log 2.pdf,Page 1,False,False,False,,OK
+2022-05-25,782700,"Nisku, AB","Hope, BC",783750,1050,450,600,,,,,,,,,,,,raw/Distance log 2.pdf,Page 1,False,False,False,,OK
+2022-05-26,783750,Hope to Surrey,"Barriere, BC",784330,580,,580,,,,,,,620,,,,,raw/Distance log 2.pdf,Page 1,True,False,False,"Origin is a route description, not a city name: ""Hope to Surrey""",NEEDS_REVIEW
+2022-05-27,784330,Barrier to Lacombe,"Nisku, AB",785380,1050,750,300,,,,,,600,,,,,,raw/Distance log 2.pdf,Page 1,True,False,False,"Origin is a route description, not a city name: ""Barrier to Lacombe""",NEEDS_REVIEW
+2022-05-30,785380,"Nisku, AB","Hope, BC",786430,1050,450,600,,,,,,310,,,,,,raw/Distance log 2.pdf,Page 1,False,False,False,,OK
+2022-05-31,786430,Hope to Surrey,"Valemount, BC",787270,840,,840,,,,,,,600,,,,,raw/Distance log 2.pdf,Page 1,True,False,False,"Origin is a route description, not a city name: ""Hope to Surrey""",NEEDS_REVIEW
+2022-06-01,787270,"Valemount, BC","Nisku, AB",787800,530,,80,,,,,,600,,,,,,raw/Distance log 2.pdf,Page 7,False,False,True,Jurisdiction KMs sum (80.0) does not match TOTAL KM (530.0),NEEDS_REVIEW
+2022-06-02,787800,"Nisku to Fort Sask,","Nisku, AB",788100,300,300,,,,,,,,,,,,,raw/Distance log 2.pdf,Page 7,True,False,False,"Origin is a route description, not a city name: ""Nisku to Fort Sask,""",NEEDS_REVIEW
+2022-06-06,788100,Nisku to Spruce Grove,"Nisku, AB",788250,150,150,,,,,,,380,,,,,,raw/Distance log 2.pdf,Page 7,True,False,False,"Origin is a route description, not a city name: ""Nisku to Spruce Grove""",NEEDS_REVIEW
+2022-06-07,788250,"Nisku, AB","Fort St. Jhon, BC",788950,700,580,120,,,,,,,,,,,,raw/Distance log 2.pdf,Page 7,False,False,False,,OK
+2022-06-08,788950,Fort st jhon to Nisku,"whitecourt, AB",789900,950,800,150,,,,,,650,,,,,,raw/Distance log 2.pdf,Page 7,True,False,False,"Origin is a route description, not a city name: ""Fort st jhon to Nisku""",NEEDS_REVIEW
+2022-06-09,789900,"Whitecourt to GP, AB",Nisku to Valleyview,791050,1150,1150,,,,,,,585,,,,,,raw/Distance log 2.pdf,Page 7,True,True,False,"Origin is a route description, not a city name: ""Whitecourt to GP, AB"" | Destination is a route description, not a city name: ""Nisku to Valleyview""",NEEDS_REVIEW
+2022-06-10,791050,"Chetwynd, BC","Nisku, AB",792200,1150,850,300,,,,,,630,,,,,,raw/Distance log 2.pdf,Page 7,False,False,False,,OK
+2022-06-14,792200,"Nisku, AB","Prince George, BC",793050,850,500,350,,,,,,420,,,,,,raw/Distance log 2.pdf,Page 7,False,False,False,,OK
+2022-06-15,793050,"Prince George, BC","Nisku, AB",793870,820,470,350,,,,,,642,,,,,,raw/Distance log 2.pdf,Page 7,False,False,False,,OK
+2022-06-16,793870,"Nisku to Fort Sask,","Nisku, AB",794270,400,400,,,,,,,,,,,,,raw/Distance log 2.pdf,Page 7,True,False,False,"Origin is a route description, not a city name: ""Nisku to Fort Sask,""",NEEDS_REVIEW
+2022-06-19,794270,"Nisku, AB","Prince George, BC",795220,950,550,400,,,,,,400,,,,,,raw/Distance log 2.pdf,Page 7,False,False,False,,OK
+2022-06-20,795220,"Prince George, BC","Nisku, AB",796200,980,580,400,,,,,,650,,,,,,raw/Distance log 2.pdf,Page 7,False,False,False,,OK
+2022-06-21,796200,"Nisku to GP, AB","Nisku, AB",797250,1050,1050,,,,,,,550,,,,,,raw/Distance log 2.pdf,Page 7,True,False,False,"Origin is a route description, not a city name: ""Nisku to GP, AB""",NEEDS_REVIEW
+2022-06-22,797250,Nisku to Fox Creek,"Nisku, AB",797850,600,600,,,,,,,,,,,,,raw/Distance log 2.pdf,Page 7,True,False,False,"Origin is a route description, not a city name: ""Nisku to Fox Creek""",NEEDS_REVIEW
+2022-06-23,797850,"Nisku, AB","Chetwynd, BC",798650,800,650,150,,,,,,570,,,,,,raw/Distance log 2.pdf,Page 7,False,False,False,,OK
+2022-06-24,798650,"Chetwynd, BC","Nisku, AB",799500,850,650,200,,,,,,645,,,,,,raw/Distance log 2.pdf,Page 7,False,False,False,,OK
+2022-06-26,799500,"Nisku, AB","Prince George, BC",800250,750,400,350,,,,,,,,,,,,raw/Distance log 2.pdf,Page 7,False,False,False,,OK
+2022-06-27,800250,"Prince George, BC","Kamloops, BC",801050,800,,800,,,,,,,450,,,,,raw/Distance log 2.pdf,Page 7,False,False,False,,OK
+2022-06-28,801050,"coldstream, BC","Abbotsford, BC",801700,650,,650,,,,,,,500,,,,,raw/Distance log 2.pdf,Page 7,False,False,False,,OK
+2022-06-29,801700,"Abbotsford, BC","Valemount, BC",802330,630,,630,,,,,,,,,,,,raw/Distance log 2.pdf,Page 7,False,False,False,,OK
+2022-06-30,802330,"Valemount, BC","Nisku, AB",802980,650,550,100,,,,,,700,,,,,,raw/Distance log 2.pdf,Page 7,False,False,False,,OK
+,,,,to F1,,,,,,,,,,,,,,,raw/Distance log 2.pdf,Page 3,False,False,False,,OK
