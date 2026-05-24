@@ -1,0 +1,12 @@
+Partitions not in metastore:	fact_trips:year=0/quarter=0	fact_trips:year=2016/quarter=1	fact_trips:year=2016/quarter=2	fact_trips:year=2020/quarter=3	fact_trips:year=2021/quarter=2	fact_trips:year=2022/quarter=1	fact_trips:year=2022/quarter=2	fact_trips:year=2022/quarter=3	fact_trips:year=2023/quarter=2	fact_trips:year=2024/quarter=2	fact_trips:year=2025/quarter=4
+Repair: Added partition to metastore fact_trips:year=0/quarter=0
+Repair: Added partition to metastore fact_trips:year=2016/quarter=1
+Repair: Added partition to metastore fact_trips:year=2016/quarter=2
+Repair: Added partition to metastore fact_trips:year=2020/quarter=3
+Repair: Added partition to metastore fact_trips:year=2021/quarter=2
+Repair: Added partition to metastore fact_trips:year=2022/quarter=1
+Repair: Added partition to metastore fact_trips:year=2022/quarter=2
+Repair: Added partition to metastore fact_trips:year=2022/quarter=3
+Repair: Added partition to metastore fact_trips:year=2023/quarter=2
+Repair: Added partition to metastore fact_trips:year=2024/quarter=2
+Repair: Added partition to metastore fact_trips:year=2025/quarter=4

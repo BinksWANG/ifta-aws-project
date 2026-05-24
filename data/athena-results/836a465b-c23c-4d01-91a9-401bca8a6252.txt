@@ -1,0 +1,10 @@
+Partitions not in metastore:	fact_fuel:year=2016/quarter=1	fact_fuel:year=2016/quarter=2	fact_fuel:year=2020/quarter=3	fact_fuel:year=2021/quarter=2	fact_fuel:year=2022/quarter=3	fact_fuel:year=2023/quarter=1	fact_fuel:year=2023/quarter=2	fact_fuel:year=2024/quarter=2	fact_fuel:year=2025/quarter=4
+Repair: Added partition to metastore fact_fuel:year=2016/quarter=1
+Repair: Added partition to metastore fact_fuel:year=2016/quarter=2
+Repair: Added partition to metastore fact_fuel:year=2020/quarter=3
+Repair: Added partition to metastore fact_fuel:year=2021/quarter=2
+Repair: Added partition to metastore fact_fuel:year=2022/quarter=3
+Repair: Added partition to metastore fact_fuel:year=2023/quarter=1
+Repair: Added partition to metastore fact_fuel:year=2023/quarter=2
+Repair: Added partition to metastore fact_fuel:year=2024/quarter=2
+Repair: Added partition to metastore fact_fuel:year=2025/quarter=4
